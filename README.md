@@ -1,6 +1,6 @@
 ### Hi, I'm Daniel
 
-BI & Data Analyst based in Paris. MSc Data Analytics & Digital Marketing (Grenoble Ecole de Management, 2026), ex-Kenvue (Johnson & Johnson).
+BI & Data Analyst based in Paris. MSc Data Analytics & Digital Marketing (Grenoble Ecole de Management), ex-Kenvue (Johnson & Johnson).
 
 I build reliable reporting from SQL to Power BI, and I fix the data and reports behind it when they break. At Kenvue I built the sell-in/sell-out analysis for 6 French retailers, combining Snowflake, NielsenIQ and retailer data-sharing in Power BI.
 
